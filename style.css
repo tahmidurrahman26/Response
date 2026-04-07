@@ -1,0 +1,287 @@
+*{
+    box-sizing: border-box;
+}
+
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+.flex-item1{
+    background-color: rgb(234, 234, 234);
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    flex: 33.33%;
+}
+
+.flex-item2{
+    background-color: aqua;
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    flex: 33.33%;
+}
+
+
+.flex-item3{
+    background-color: rgba(255, 251, 0, 0.944);
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    flex: 33.33%;
+}
+
+.flex-container2{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.flex-item4{
+    background-color: rgb(0, 255, 89);
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    flex: 50%;
+}
+
+.flex-item5{
+    background-color: rgb(252, 6, 153);
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    flex: 33.33%;
+}
+
+@media (max-width:600px) {
+    .flex-item{
+        flex: 50%;
+        background-color: blueviolet;
+    }
+    .flex-item3{
+        flex: 100%;
+        background-color: rgb(252, 252, 0);
+    }
+  
+}
+
+
+
+    /* <!-- Start of Hero Section --> */
+
+.Herosection{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin: 50px;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ /* <!-- End of Hero Section --> */
+
+ /* <!-- Start of About Section --> */
+
+ .About{
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+    margin: 50px;
+    padding: 40px;
+    line-height: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+ .Aboutinfo{
+    margin-top: 20px;
+ }
+ /* <!-- End of About Section --> */
+
+ /* <!-- Start of Skill Section --> */
+
+.skills {
+  padding: 40px;
+  background: #ffffff;
+  font-family: Arial;
+}
+
+.skills h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 60%;
+  margin: auto;
+}
+
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+
+.bar {
+  height: 12px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+
+.fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+
+/* Skill Levels */
+.html { width: 90%; background: #ff5733; }
+.css { width: 85%; background: #3399ff; }
+.js { width: 75%; background: #f7df1e; }
+.python { width: 70%; background: #4b8bbe; }
+.design { width: 80%; background: #ff66cc; }
+
+ /* <!-- End of skill Section --> */
+
+  /* <!-- Start of Service Section --> */
+  
+
+.Servicepic{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.Service{
+    margin: 50px;
+    padding: 50px;
+}
+
+  /* <!-- End of Service Section --> */
+
+    /* <!-- Start of Portfolio Section --> */
+
+.portfolio details{
+    text-align: center;
+    display: flex;
+ }
+.portfolio-details{
+    text-align: center;
+}
+.div-top{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+.bottom{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+.ExperienceEducation{
+    display: flex;
+
+}
+
+.Education{
+    display: flex;
+
+}
+
+.Education{
+    display: flex;
+    margin-top: 10px;
+    margin-left:20px ;
+    margin-right:20px ;
+}
+
+.Testimonial{
+    text-align: center;
+    background-color: rgb(44, 14, 173);
+    color: aliceblue;
+    background-size:80% ;
+    margin-top: 50px ;
+    margin-bottom: 50px;
+    padding: 50px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+}
+.contact{
+    display: flex;
+    gap: 40px;
+    margin-left: 300px ;
+}
+.form input{
+    padding: 20px;
+    gap: 10px;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-left:50px ;
+    padding-right:50px ;
+    background-color: black;
+    color: antiquewhite;
+}
+.copy{
+    text-align: center;
+    padding: 50px;
+}
+
+
+@media(max-width:600px){
+    .Herosection{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:600px){
+    .About{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:600px){
+    .skills-list{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:600px){
+    .portfolio{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:600px){
+    .portfolio{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:600px){
+    .portfolio{
+        flex-wrap: wrap;
+    }
+}
